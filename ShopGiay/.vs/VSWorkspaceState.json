@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BookShop",
+    "\\BookShop\\Views",
+    "\\BookShop\\Views\\Account",
+    "\\BookShop\\Views\\OwnerOrder",
+    "\\BookShop\\Views\\Product",
+    "\\BookShop\\Views\\Shared"
+  ],
+  "PreviewInSolutionExplorer": false
+}

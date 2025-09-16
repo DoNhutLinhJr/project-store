@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|c:\\users\\asus nhat linh\\onedrive\\documents\\shopgiay\\bookshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|c:\\users\\asus nhat linh\\onedrive\\documents\\shopgiay\\bookshop\\views\\adminuser\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\views\\adminuser\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|c:\\users\\asus nhat linh\\onedrive\\documents\\shopgiay\\bookshop\\data\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\data\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|c:\\users\\asus nhat linh\\onedrive\\documents\\shopgiay\\bookshop\\data\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\data\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|c:\\users\\asus nhat linh\\onedrive\\documents\\shopgiay\\bookshop\\views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|c:\\users\\asus nhat linh\\onedrive\\documents\\shopgiay\\bookshop\\views\\cart\\succ.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23346B28-0F2B-4F6E-8965-4BD0055F1D92}|BookShop\\BookShop.csproj|solutionrelative:bookshop\\views\\cart\\succ.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BookShop\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BookShop\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-23T06:27:04.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Data\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "BookShop\\Data\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Data\\Models\\Users.cs",
+              "RelativeToolTip": "BookShop\\Data\\Models\\Users.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T17:36:00.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Data\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "BookShop\\Data\\Models\\Products.cs",
+              "ToolTip": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Data\\Models\\Products.cs",
+              "RelativeToolTip": "BookShop\\Data\\Models\\Products.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T17:35:56.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Views\\AdminUser\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookShop\\Views\\AdminUser\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Views\\AdminUser\\Index.cshtml",
+              "RelativeToolTip": "BookShop\\Views\\AdminUser\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-22T13:37:59.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Views\\Home\\Search.cshtml",
+              "RelativeDocumentMoniker": "BookShop\\Views\\Home\\Search.cshtml",
+              "ToolTip": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Views\\Home\\Search.cshtml",
+              "RelativeToolTip": "BookShop\\Views\\Home\\Search.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-22T13:37:40.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Succ.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Views\\Cart\\Succ.cshtml",
+              "RelativeDocumentMoniker": "BookShop\\Views\\Cart\\Succ.cshtml",
+              "ToolTip": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\Views\\Cart\\Succ.cshtml",
+              "RelativeToolTip": "BookShop\\Views\\Cart\\Succ.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-12T15:47:10.636Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

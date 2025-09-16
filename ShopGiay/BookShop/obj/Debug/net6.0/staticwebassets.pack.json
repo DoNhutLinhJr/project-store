@@ -1,0 +1,253 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\BookShop.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BookShop.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\ad1.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\ad1.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\ad2.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\ad2.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\ad3.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\ad3.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\ad4.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\ad4.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\ad5.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\ad5.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\ad6.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\ad6.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\m1.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\m1.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\m2.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\m2.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\m3.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\m3.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\m4.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\m4.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\m5.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\m5.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\m6.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\m6.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\nike1.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\nike1.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\nike2.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\nike2.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\nike3.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\nike3.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\nike4.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\nike4.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\nike5.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\nike5.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\nike6.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\nike6.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\p1.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\p1.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\p2.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\p2.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\p3.jpg",
+      "PackagePath": "staticwebassets\\imgProduct\\p3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\p4.jpg",
+      "PackagePath": "staticwebassets\\imgProduct\\p4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\p5.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\p5.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProduct\\p6.webp",
+      "PackagePath": "staticwebassets\\imgProduct\\p6.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProfile\\150.png",
+      "PackagePath": "staticwebassets\\imgProfile\\150.png"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProfile\\avatar.png",
+      "PackagePath": "staticwebassets\\imgProfile\\avatar.png"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\imgProfile\\favicon.ico",
+      "PackagePath": "staticwebassets\\imgProfile\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\img\\anhnen2.jpg",
+      "PackagePath": "staticwebassets\\img\\anhnen2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\img\\anhnen3.webp",
+      "PackagePath": "staticwebassets\\img\\anhnen3.webp"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\img\\anhnen3.webp.jpg",
+      "PackagePath": "staticwebassets\\img\\anhnen3.webp.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\img\\anhnennam.jpg",
+      "PackagePath": "staticwebassets\\img\\anhnennam.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\img\\carousel-1.png",
+      "PackagePath": "staticwebassets\\img\\carousel-1.png"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\img\\carousel-2.png",
+      "PackagePath": "staticwebassets\\img\\carousel-2.png"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\img\\carousel-3.png",
+      "PackagePath": "staticwebassets\\img\\carousel-3.png"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\img\\dalo.jpg",
+      "PackagePath": "staticwebassets\\img\\dalo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\js\\main.js",
+      "PackagePath": "staticwebassets\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\animate\\animate.css",
+      "PackagePath": "staticwebassets\\lib\\animate\\animate.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\animate\\animate.min.css",
+      "PackagePath": "staticwebassets\\lib\\animate\\animate.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\easing\\easing.js",
+      "PackagePath": "staticwebassets\\lib\\easing\\easing.js"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\easing\\easing.min.js",
+      "PackagePath": "staticwebassets\\lib\\easing\\easing.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\assets\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\ajax-loader.gif"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\assets\\owl.carousel.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.carousel.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\assets\\owl.carousel.min.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.carousel.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\assets\\owl.theme.default.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.theme.default.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\assets\\owl.theme.default.min.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.theme.default.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\assets\\owl.theme.green.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.theme.green.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\assets\\owl.theme.green.min.css",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.theme.green.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\assets\\owl.video.play.png",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\assets\\owl.video.play.png"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\owl.carousel.js",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\owl.carousel.js"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\owlcarousel\\owl.carousel.min.js",
+      "PackagePath": "staticwebassets\\lib\\owlcarousel\\owl.carousel.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\waypoints\\links.php",
+      "PackagePath": "staticwebassets\\lib\\waypoints\\links.php"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\waypoints\\waypoints.min.js",
+      "PackagePath": "staticwebassets\\lib\\waypoints\\waypoints.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\wow\\wow.js",
+      "PackagePath": "staticwebassets\\lib\\wow\\wow.js"
+    },
+    {
+      "Id": "C:\\Users\\ASUS NHAT LINH\\OneDrive\\Documents\\ShopGiay\\BookShop\\wwwroot\\lib\\wow\\wow.min.js",
+      "PackagePath": "staticwebassets\\lib\\wow\\wow.min.js"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.BookShop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.BookShop.props",
+      "PackagePath": "build\\BookShop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.BookShop.props",
+      "PackagePath": "buildMultiTargeting\\BookShop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.BookShop.props",
+      "PackagePath": "buildTransitive\\BookShop.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

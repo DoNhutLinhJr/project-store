@@ -1,0 +1,8 @@
+Tài khoản admnin:
+Tên đăng nhập: admin
+Mật khẩu: 123456
+
+Tài khoản owner:
+Tên đăng nhập: owner
+Mật khẩu: 123456
+
